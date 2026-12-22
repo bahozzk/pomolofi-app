@@ -1,0 +1,35 @@
+*.iml
+.gradle/
+.idea/
+local.properties
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.jks
+*.keystore
+.DS_Store
+
+
+# IDE / Android Studio
+.idea/
+
+# AI araci ve guvenlik
+.agent/
+.artifacts/
+litellm_config.yaml
+
+# Gecici dosyalar, scriptler ve ornek JSON'lar
+deps.txt
+fix_components.py
+fix_leg.py
+flixbus_sample.json
+grenoble.json
+munich.json
+trip_details.json
+scratch.kt
+scratch/
+app/google-services.json
+AGENTS.md
